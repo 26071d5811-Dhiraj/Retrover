@@ -1,0 +1,10 @@
+# Secrets & local config
+.env
+
+# Generated outputs & caches
+outputs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
